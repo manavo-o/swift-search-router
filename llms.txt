@@ -12,5 +12,4 @@
 
 - [Benchmarks and limitations](https://github.com/manavo-o/swift-search-router#benchmarks): synthetic English panels, Apple M4 release timings, reproduction commands.
 - [Hugging Face model card](https://huggingface.co/Specter101/swift-search-router): weights, data, and model details.
-- [Optional README acknowledgment](https://github.com/manavo-o/swift-search-router#acknowledgments): copy-ready Markdown for projects using this library.
 - [MIT license](https://github.com/manavo-o/swift-search-router/blob/main/LICENSE)

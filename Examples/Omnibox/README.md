@@ -12,7 +12,3 @@ swift run Omnibox --automatic --web "explain monads"  # web
 ```
 
 In a browser, read the automatic routing preference from settings and the web override from the current submission. Keep URLs, commands, and explicit navigation choices outside this function.
-
-## Acknowledgments
-
-Thanks to the [Swift Search Router](https://github.com/manavo-o/swift-search-router) contributors for the on-device classifier that routes searches between the web and an AI assistant.

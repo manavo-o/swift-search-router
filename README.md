@@ -99,16 +99,6 @@ Edit [Training/search-intent.tsv](Training/search-intent.tsv) using one lowercas
 
 The [Swift trainer](Training/train-search.swift) fits the general model first, then fits a numeric correction with the general scores held fixed. Commit the updated dataset and generated tables together. Keep evaluation queries out of training.
 
-## Acknowledgments
-
-If your browser uses Swift Search Router, we’d appreciate a mention in your README. Here’s optional Markdown you can copy.
-
-```markdown
-Thanks to the [Swift Search Router](https://github.com/manavo-o/swift-search-router) contributors for the on-device classifier that routes searches between the web and an AI assistant.
-```
-
-For a software citation, see [CITATION.cff](https://github.com/manavo-o/swift-search-router/blob/main/CITATION.cff).
-
 ## Origin and license
 
-We created Swift Search Router as an independent project and later integrated it into [RadianTweaks](https://github.com/super-original/RadianTweaks). Distributed under the [MIT License](LICENSE).
+We created Swift Search Router as an independent project and later integrated it into [RadianTweaks](https://github.com/super-original/RadianTweaks). Distributed under the [MIT License](LICENSE). For a software citation, see [CITATION.cff](https://github.com/manavo-o/swift-search-router/blob/main/CITATION.cff).
