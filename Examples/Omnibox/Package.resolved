@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "swift-search-router",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/manavo-o/swift-search-router.git",
+      "state" : {
+        "revision" : "7c6582949222c73e460e362aeb1fa0de731cb5f4",
+        "version" : "0.1.0"
+      }
+    }
+  ],
+  "version" : 2
+}

@@ -1,6 +1,8 @@
 # Swift Search Router
 
-**Decide whether an address-bar search belongs in web search or an AI assistant, on device.** One synchronous Swift call, no network requests, no model server, and no external dependencies.
+**Swift Search Router is an on-device intent classifier for AI browsers.** It helps a browser decide whether an English address-bar query should go to web search or an AI assistant. The Swift package makes that decision in one synchronous call, without network access, API keys, or external dependencies.
+
+[Install](#add-to-your-browser) · [Runnable omnibox example](https://github.com/manavo-o/swift-search-router/tree/main/Examples/Omnibox) · [Hugging Face model](https://huggingface.co/Specter101/swift-search-router) · [Plain-text integration guide](https://github.com/manavo-o/swift-search-router/blob/main/llms.txt)
 
 On an Apple M4, the classifier averaged **57 ns per general query** and **124 ns per numeric query** in a warm release benchmark. The compiled lookup tables contain **34 KiB** of data. [Reproduce the measurements](#benchmarks).
 
@@ -31,7 +33,14 @@ Then add the library to your browser target’s dependencies.
 
 The package includes generated weights. Installing it runs no training script and downloads no additional model.
 
-## Where it fits in an address bar
+## How do I route an omnibox query to web search or AI?
+
+The [sample app](https://github.com/manavo-o/swift-search-router/tree/main/Examples/Omnibox) demonstrates this decision locally. From the repository root, try the same search with automatic AI routing off and on.
+
+```sh
+swift run --package-path Examples/Omnibox Omnibox "explain monads"              # web
+swift run --package-path Examples/Omnibox Omnibox --automatic "explain monads"  # assistant
+```
 
 Call the classifier **after your browser resolves navigation and explicit user choices**. Let URLs, local paths, bookmarks, selected completions, site searches, and commands follow their normal handlers. Pass only a committed search query to this function.
 
@@ -89,6 +98,16 @@ make check       # verify deterministic weights, run tests and benchmark
 Edit [Training/search-intent.tsv](Training/search-intent.tsv) using one lowercase label (`web` or `ai`), a tab, and a query per line. Keep the single blank line between the general corpus and supplemental numeric examples. Every supplemental query must contain a number.
 
 The [Swift trainer](Training/train-search.swift) fits the general model first, then fits a numeric correction with the general scores held fixed. Commit the updated dataset and generated tables together. Keep evaluation queries out of training.
+
+## Acknowledgments
+
+If your browser uses Swift Search Router, we’d appreciate a mention in your README. Here’s optional Markdown you can copy.
+
+```markdown
+Thanks to the [Swift Search Router](https://github.com/manavo-o/swift-search-router) contributors for the on-device classifier that routes searches between the web and an AI assistant.
+```
+
+For a software citation, see [CITATION.cff](https://github.com/manavo-o/swift-search-router/blob/main/CITATION.cff).
 
 ## Origin and license
 

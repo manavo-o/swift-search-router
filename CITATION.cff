@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Swift Search Router in your work, please cite the project."
+title: Swift Search Router
+type: software
+authors:
+  - name: Swift Search Router contributors
+repository-code: "https://github.com/manavo-o/swift-search-router"
+url: "https://huggingface.co/Specter101/swift-search-router"
+license: MIT
+keywords:
+  - AI browser
+  - intent classification
+  - omnibox
+  - Swift
