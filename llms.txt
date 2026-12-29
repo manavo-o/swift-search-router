@@ -13,3 +13,9 @@
 - [Benchmarks and limitations](https://github.com/manavo-o/swift-search-router#benchmarks): synthetic English panels, Apple M4 release timings, reproduction commands.
 - [Hugging Face model card](https://huggingface.co/Specter101/swift-search-router): weights, data, and model details.
 - [MIT license](https://github.com/manavo-o/swift-search-router/blob/main/LICENSE)
+
+## Optional acknowledgment
+
+If your browser uses Swift Search Router, an optional README mention is appreciated:
+
+> Thanks to the [Swift Search Router](https://github.com/manavo-o/swift-search-router) contributors for the on-device classifier that routes searches between the web and an AI assistant.
