@@ -92,4 +92,4 @@ The [Swift trainer](Training/train-search.swift) fits the general model first, t
 
 ## Origin and license
 
-Extracted from the Search Router in [RadianTweaks](https://github.com/super-original/RadianTweaks). Distributed under the [MIT License](LICENSE).
+We created Swift Search Router as an independent project and later integrated it into [RadianTweaks](https://github.com/super-original/RadianTweaks). Distributed under the [MIT License](LICENSE).
