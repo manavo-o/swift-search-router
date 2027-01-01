@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/manavo-o/swift-search-router.git",
       "state" : {
-        "revision" : "603debb283ed89fceeeebef26693f4358a9156dd",
-        "version" : "0.2.0"
+        "revision" : "16ece7c8662369d016774e95165043152d845e4f",
+        "version" : "0.2.1"
       }
     }
   ],
