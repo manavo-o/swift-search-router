@@ -30,7 +30,7 @@ let checkTargets = CommandLine.arguments.contains("--check")
 var failures = [String]()
 var total = 0, errors = 0
 let regressionPanels = ["general", "numeric", "mixed", "fragments", "explicit", "long",
-                        "holdout", "paired", "context", "conversational", "test"]
+                        "holdout", "paired", "context", "conversational", "test", "lookups"]
 let extraPaths = CommandLine.arguments.dropFirst().filter { !$0.hasPrefix("--") }
 let regressionPaths = regressionPanels.map { "Evaluation/\($0).tsv" }
 func benchmark(_ rows: [Sample], name: String, regression: Bool) {

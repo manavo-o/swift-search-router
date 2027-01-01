@@ -14,6 +14,21 @@ final class RouterTests: XCTestCase {
         }
     }
 
+    func testWebLookups() {
+        for query in ["180 lbs in kg", "  14 UTC to CST  ", "8:15 pm PST to EST",
+                      "500 mb to gib", "1200 square feet to square meters", "45 mpg to l/100km",
+                      "linkedin saved jobs", "senior backend engineer jobs remote rust", "hybrid jobs boston"] {
+            XCTAssertTrue(SearchIntent.prefersWeb(query), query)
+            XCTAssertFalse(SearchIntent.predict(query), query)
+        }
+        for query in ["how to code", "how do remote jobs work", "compare hybrid jobs",
+                      "remote jobs?", "explain saved jobs", "convert kg to lbs and show the math",
+                      "why is 1 mb smaller than 1 mib", "12 kg in total",
+                      "ideas for a presentation on finding remote jobs"] {
+            XCTAssertFalse(SearchIntent.prefersWeb(query), query)
+        }
+    }
+
     func testNumericIntent() {
         for query in ["39 divided by 1.5", "640 + 19", "780 * 15", "23% of 580"] {
             XCTAssertTrue(SearchIntent.predict(query), query)

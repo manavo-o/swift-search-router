@@ -22,7 +22,7 @@ Use Swift Package Manager with Swift 5.9 or newer. In Xcode, choose **File → A
 For a Swift package, add the repository to your package dependencies.
 
 ```swift
-.package(url: "https://github.com/manavo-o/swift-search-router.git", from: "0.2.0")
+.package(url: "https://github.com/manavo-o/swift-search-router.git", from: "0.2.1")
 ```
 
 Then add the library to your browser target’s dependencies.
@@ -71,7 +71,7 @@ The current model routed **2,385/2,498 (95.48%)** correctly both as written and 
 
 ### Development history
 
-Eleven earlier panels now serve as regression tests. Their mistakes informed changes to the vocabulary, training examples and model settings. The current 3,686/3,686 regression score measures how well the router retains those fixes. The table records what earlier candidates achieved **before reviewing each panel’s errors**.
+Eleven earlier panels now serve as regression tests. Their mistakes informed changes to the vocabulary, training examples and model settings. Version 0.2.1 retained all 3,686 earlier cases. It also scored 24/24 on a new [focused regression panel](Evaluation/lookups.tsv) covering conversions, job listings and related questions. Version 0.2.0 scored 13/24 on the same panel. These targeted examples are separate from the independent test. The table records what earlier candidates achieved **before reviewing each panel’s errors**.
 
 | Panel | Earlier result | Author |
 | --- | ---: | --- |
@@ -87,26 +87,29 @@ The previous [100-query test](Evaluation/test.tsv) scored 100/100 when it was fi
 
 | Panel | Correct | Time/query | p99 | Max |
 | --- | ---: | ---: | ---: | ---: |
-| [General](Evaluation/general.tsv) | 308/308 | 589 ns | 5,625 ns | 9,250 ns |
-| [Numeric](Evaluation/numeric.tsv) | 295/295 | 660 ns | 5,041 ns | 8,041 ns |
-| [Mixed](Evaluation/mixed.tsv) | 396/396 | 724 ns | 6,000 ns | 11,625 ns |
-| [Fragments](Evaluation/fragments.tsv) | 484/484 | 679 ns | 6,000 ns | 40,833 ns |
-| [Explicit](Evaluation/explicit.tsv) | 584/584 | 1,623 ns | 9,625 ns | 13,834 ns |
-| [Long](Evaluation/long.tsv) | 399/399 | 3,426 ns | 17,916 ns | 25,833 ns |
-| [Former holdout](Evaluation/holdout.tsv) | 500/500 | 3,782 ns | 16,375 ns | 31,459 ns |
-| [Paired](Evaluation/paired.tsv) | 100/100 | 1,667 ns | 5,667 ns | 6,916 ns |
-| [Context](Evaluation/context.tsv) | 400/400 | 3,094 ns | 13,542 ns | 17,541 ns |
-| [Conversational](Evaluation/conversational.tsv) | 120/120 | 1,605 ns | 9,000 ns | 9,250 ns |
-| [Earlier test](Evaluation/test.tsv) | 100/100 | 1,833 ns | 8,333 ns | 9,167 ns |
-| [Earlier test + typo](Evaluation/test.tsv) | 100/100 | 3,417 ns | 11,041 ns | 11,208 ns |
-| [Luna development](Evaluation/luna.tsv) | 1,298/1,304 | 2,523 ns | 11,500 ns | 76,583 ns |
-| [Luna development + typo](Evaluation/luna.tsv) | 1,298/1,304 | 4,600 ns | 13,500 ns | 31,333 ns |
-| [Independent Helium](Evaluation/helium.tsv) | 2,385/2,498 | 7,626 ns | 24,916 ns | 59,792 ns |
-| [Independent Helium + typo](Evaluation/helium.tsv) | 2,385/2,498 | 9,621 ns | 27,625 ns | 46,333 ns |
+| [General](Evaluation/general.tsv) | 308/308 | 2,213 ns | 8,500 ns | 37,791 ns |
+| [Numeric](Evaluation/numeric.tsv) | 295/295 | 2,552 ns | 8,584 ns | 10,792 ns |
+| [Mixed](Evaluation/mixed.tsv) | 396/396 | 1,776 ns | 7,500 ns | 23,125 ns |
+| [Fragments](Evaluation/fragments.tsv) | 484/484 | 1,989 ns | 8,292 ns | 11,041 ns |
+| [Explicit](Evaluation/explicit.tsv) | 584/584 | 2,652 ns | 12,792 ns | 17,042 ns |
+| [Long](Evaluation/long.tsv) | 399/399 | 4,075 ns | 17,542 ns | 32,167 ns |
+| [Former holdout](Evaluation/holdout.tsv) | 500/500 | 4,074 ns | 16,625 ns | 31,417 ns |
+| [Paired](Evaluation/paired.tsv) | 100/100 | 1,605 ns | 5,333 ns | 11,208 ns |
+| [Context](Evaluation/context.tsv) | 400/400 | 4,490 ns | 16,250 ns | 28,500 ns |
+| [Conversational](Evaluation/conversational.tsv) | 120/120 | 1,519 ns | 7,917 ns | 9,666 ns |
+| [Earlier test](Evaluation/test.tsv) | 100/100 | 1,789 ns | 7,708 ns | 9,000 ns |
+| [Earlier test + typo](Evaluation/test.tsv) | 100/100 | 3,152 ns | 10,167 ns | 13,167 ns |
+| [Focused lookups](Evaluation/lookups.tsv) | 24/24 | 1,741 ns | 4,333 ns | 5,375 ns |
+| [Luna development](Evaluation/luna.tsv) | 1,298/1,304 | 3,843 ns | 12,833 ns | 33,584 ns |
+| [Luna development + typo](Evaluation/luna.tsv) | 1,298/1,304 | 5,870 ns | 15,292 ns | 79,583 ns |
+| [Independent Helium](Evaluation/helium.tsv) | 2,385/2,498 | 7,489 ns | 24,625 ns | 61,416 ns |
+| [Independent Helium + typo](Evaluation/helium.tsv) | 2,385/2,498 | 9,683 ns | 29,750 ns | 124,625 ns |
 
 Measurements cover synchronous classification on Apple M4, macOS, Swift 6.4.2. They exclude providers and network time. Each reported time per query is the median of nine warm batch averages. Each batch makes up to 500 passes, targeting 12,000 calls per panel. The p99 and maximum come from ten separately timed calls per query, including clock overhead. These measurements cannot guarantee a deadline on every device.
 
 ## How it works
+
+Version 0.2.1 incorporates the web lookup rules from RadianTweaks into `SearchIntent.predict`. The learned weights are unchanged. For short queries the router keeps bare conversions such as `180 lbs in kg` and job listings such as `remote payroll jobs` on the web. The job rule looks for `jobs` with `remote`, `hybrid` or `saved` in at most seven words. It skips question marks and common question or instruction openers. These heuristics can miss unfamiliar units or misread terse requests. The calling browser still handles navigation, commands and manual choices.
 
 [SearchIntent](Sources/SearchRouter/Intent.swift) uses sparse logistic regression with hashed words, adjacent pairs, word positions and query shape. General features get a learned adjustment on queries with at least ten whitespace-separated words. The tokenizer distinguishes likely years from quantities, retains mixed identifiers such as `M3` and also scores their digit-masked forms. Numeric features capture nearby words and arithmetic operators.
 

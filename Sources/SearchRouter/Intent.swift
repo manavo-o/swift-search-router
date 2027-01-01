@@ -1,3 +1,7 @@
+#if !TRAINING
+import Foundation
+#endif
+
 public enum SearchIntent {
     // FNV-1a over lowercase token bytes.
     private static let seed: UInt64 = 14695981039346656037
@@ -382,6 +386,42 @@ public enum SearchIntent {
         return weights[index] >> 24 == (key & fingerprintMask) ? index : nil
     }
 
+    // Keep bare conversions and job-listing lookups in the search engine.
+    // Only check short queries that the statistical model would send to AI.
+    private static let conversion: NSRegularExpression = {
+        let unit = #"(?:kg|lbs?|oz|g|mg|km|mi|ft|cm|m|mm|[kmgt]i?b|utc|gmt|[pecm][sd]t|(?:sq|square)\s+(?:ft|feet|meters?|metres?|m|yards?)|mpg|l/100km)"#
+        return try! NSRegularExpression(
+            pattern: #"^(?:\d+(?:[.,:]\d+)?\s*(?:[ap]m\s+)?)?"# + unit + #"\s+(?:to|in)\s+"# + unit + #"$"#,
+            options: .caseInsensitive)
+    }()
+
+    static func prefersWeb(_ input: String) -> Bool {
+        guard input.utf8.count <= 100 else { return false }
+        // Most inputs contain neither a conversion separator nor "jobs".
+        // Skip tokenization and the regular expression for those searches.
+        var pair: UInt16 = 0
+        var hasSeparator = false, hasJobPrefix = false
+        for byte in input.utf8 {
+            pair = (pair << 8) | UInt16(byte | 32)
+            switch pair {
+            case 0x746f, 0x696e: hasSeparator = true // to, in
+            case 0x6a6f: hasJobPrefix = true // jo
+            default: break
+            }
+        }
+        guard hasSeparator || hasJobPrefix else { return false }
+        let words = input.lowercased().split(whereSeparator: \.isWhitespace)
+        if hasSeparator && (words.contains("to") || words.contains("in")) {
+            let query = input.trimmingCharacters(in: .whitespacesAndNewlines)
+            if conversion.firstMatch(in: query, range: NSRange(query.startIndex..., in: query)) != nil { return true }
+        }
+        guard hasJobPrefix, words.count <= 7, words.contains("jobs"), !input.contains("?"),
+              let first = words.first,
+              !["what", "why", "how", "can", "are", "do", "which", "explain", "compare", "list"].contains(first)
+        else { return false }
+        return words.contains("saved") || words.contains("remote") || words.contains("hybrid")
+    }
+
     /// Returns true for a likely AI request. Pass only searches already cleared for routing.
     public static func predict(_ query: String) -> Bool {
         guard query.utf8.count <= 2048 else { return false }
@@ -392,7 +432,7 @@ public enum SearchIntent {
             base += unpack(weights[index], long: long)
             context += Int(contextWeights[index]) * (opening ? 2 : 1)
         }
-        return classify(base: base, context: context, long: isLong)
+        return classify(base: base, context: context, long: isLong) && !prefersWeb(query)
     }
     #endif
 }
