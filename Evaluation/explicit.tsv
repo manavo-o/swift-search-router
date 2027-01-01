@@ -1,0 +1,584 @@
+ai	draft a quick sick day email
+ai	if I invest $450 every month at 7% compounded monthly for 18 years how much of the final balance is pure interest
+ai	explain oauth2 pkce simply
+ai	help me plan a 4-day driving itinerary from Denver to Moab without spending more than 5 hours in the car each day
+ai	my toddler suddenly refuses to stay in bed after 8pm, give me a realistic 2-week reset strategy
+ai	write a Python function that parses semicolon-delimited CSV rows while preserving quoted fields and escaped quotes
+ai	why does my Docker container exit with code 137 right after loading a 2 GB dataset in Kubernetes
+ai	name 5 cozy coffee shops (fictional)
+ai	compare taking a $140k salaried job with 20 days PTO against a $92/hr W2 contract with zero paid leave
+ai	walk me through solving 3x + 2y = 19 and 5x - y = 14 step by step and double check the result
+ai	turn these messy meeting notes into a crisp five-bullet status update for our VP of Engineering
+ai	should I refinance my 6.75% mortgage down to 5.9% if closing costs are $5400 and we might move in 4 years
+ai	explain why floating-point addition gives 0.1 + 0.2 != 0.3 to someone who only knows Excel
+ai	rephrase politely: stop pinging me after 6pm
+ai	30 min core workout no equipment
+ai	debug why this SQL LEFT JOIN keeps multiplying my revenue totals by 3 when joining orders to order_notes
+ai	give me 8 thoughtful questions to ask a startup CTO during a staff engineer final interview
+ai	we're considering pulling our 7-year-old out of travel soccer for one season because weekends feel exhausting—help me weigh fairness to teammates against family burnout
+ai	python regex for uk postcodes
+ai	summarize the real trade-offs between server-side rendering, static generation, and client-side SPAs for a small docs site
+ai	toast ideas for mom's 60th birthday
+ai	two trains leave 285 miles apart heading toward each other at 55 mph and 40 mph, how long until they pass
+ai	explain how public key signatures prove authenticity without needing to share the private key beforehand
+ai	I have chicken thighs, canned chickpeas, lemon, spinach, and rice—give me a weeknight dinner plan in under 35 minutes
+ai	my laptop battery drains from 80% to 15% in two hours after upgrading macOS, help me diagnose what's hogging power
+ai	brainstorm 10 low-budget rainy day activities for a mixed group of 6 kids aged 5 to 11
+ai	refactor nested if statements in python
+ai	short linkedin bio for backend dev
+ai	if a test has 98% sensitivity and 95% specificity for a condition affecting 1 in 200 people, what's the chance a positive is real
+ai	give me a calm script for pushing back when a client keeps sneaking out-of-scope requests into Slack
+ai	plan a 12-week study schedule to learn conversational Spanish practicing 25 minutes on weekdays
+ai	explain gradient descent like I'm hiking downhill in thick fog with only a compass and slope feel
+ai	bash command to bulk rename jpg to png
+ai	why would my React component trigger an infinite re-render loop right after moving a callback into useEffect
+ai	critique this pitch angle: selling custom dog portrait puzzles exclusively through veterinary waiting rooms
+ai	help me build a monthly budget on $4,800 take-home pay while aggressively paying down $18,500 in credit card debt at 24% APR
+ai	draft a condolence card note for a coworker whose father passed away when I didn't know him well
+ai	translate this technical jargon into plain English for homeowners: static pressure in your ductwork is above design spec
+ai	write unit test edge cases I should cover for a function that prorates SaaS subscriptions mid-billing cycle
+ai	how do I decide between repairing a 2016 Honda Fit with a $2,100 transmission bill or buying something newer
+ai	explain the difference between correlation, confounding, and reverse causality using three everyday examples
+ai	brainstorm indie game mechanics using shadows
+ai	my sourdough starter smells like acetone after 12 hours on the counter, talk me through fixing its feeding ratio
+ai	swift async await retry helper
+ai	rewrite this landlord repair request so it sounds calm and neighborly while clearly documenting the 3 missed appointments and our right to follow up next week
+ai	calculate the weighted average cost of capital if equity is 70% at 11% and after-tax debt is 30% at 4.8%
+ai	condense a 6-page research abstract style argument into three clear takeaways for a non-technical board
+ai	what questions should I ask myself before adopting a second dog when our first rescue is still reactive on leashes
+ai	write a PostgreSQL migration strategy to rename a heavily queried column on a 40-million-row table with zero downtime
+ai	explain why airplanes don't fly in straight lines on flat world maps without using heavy trigonometry
+ai	ooo message for 2 week vacation
+ai	a recipe calls for 3/4 cup buttermilk for 12 muffins, scale it to 18 muffins and suggest a dairy substitute
+ai	help me troubleshoot why my Wi-Fi speed drops from 600 Mbps next to the router to 22 Mbps one room over
+ai	brainstorm 15 newsletter topic ideas for independent bookshop owners navigating rising shipping costs
+ai	compare SQLite with WAL mode against Postgres for a single-node internal tool with 25 concurrent users
+ai	write a firm but fair message declining my friend's request to co-sign a $28,000 car loan
+ai	outline a 10-minute lightning talk on feature flags for skeptical engineers who think they just add dead branches and extra QA overhead
+ai	explain why putting ice directly inside a thermos of hot soup ruins the insulation illusion vs thermal mass
+ai	create a TypeScript utility type that makes only nested specified keys optional without breaking union types
+ai	my car shakes at 65 mph but drives smoothly at 35 mph, help me narrow down the likeliest mechanical causes
+ai	give me five opening paragraphs for a memoir essay about inheriting my grandfather's half-finished workshop
+ai	15% tip on $84.60 split 3 ways
+ai	help me design a weekend reset routine so Sundays don't feel like dread starting at 3pm
+ai	rewrite this job description to remove subtle jargon and make the 5 must-have skills unmistakably clear
+ai	explain the CAP theorem with concrete failure scenarios rather than abstract Venn diagrams
+ai	draft a cold email to a local museum curator proposing a small community photography exhibition
+ai	I want to host Thanksgiving for 11 guests using only one oven, build me a timed cooking schedule starting 2 days out
+ai	why does my Go HTTP server leak goroutines whenever an upstream webhook times out after 5 seconds
+ai	brainstorm 10 unconventional themes for a 30th birthday dinner party at home under $350 total
+ai	compare buying index funds monthly versus investing a $50,000 windfall all at once when markets feel pricey
+ai	explain what interest rate swaps actually accomplish for a regional bank managing 10-year fixed loans
+ai	sql to dedupe rows keeping latest
+ai	my indoor monstera has yellowing bottom leaves and wet soil after 9 days, help me diagnose root rot vs overwatering
+ai	act as a skeptical angel investor and poke holes in an app that splits youth sports carpool duties
+ai	derive the break-even unit count if fixed costs are $42,000, selling price is $65, and variable cost is $37
+ai	quick apology note for missing deadline
+ai	why use mutex vs rwlock
+ai	build me a realistic 3-month savings plan to put aside $6,000 for an emergency fund before October
+ai	write a Go test table covering malformed UTF-8, empty slices, and boundary integers for a slug generator
+ai	why do my Bluetooth earbuds sound robotic and drop stereo quality only when I join a Zoom call on Windows
+ai	brainstorm 6 trivia team names
+ai	help me weigh quitting a stable corporate role to finish a 6-month carpentry certificate program
+ai	check my reasoning: if all glops are binks and no binks are drats, can some drats still be glops
+ai	draft a respectful email to my kid's 3rd grade teacher asking about extra reading support without sounding accusing
+ai	5 vegetarian lunches under 500 cal
+ai	explain why glass looks transparent while salt crystals made of transparent atoms look white as powder
+ai	write a Python decorator that retries flaky network calls with exponential backoff and random jitter
+ai	my Git rebase went sideways and shows 18 conflicted commits, walk me through recovering cleanly with reflog
+ai	suggest 7 practical ways to split household chores fairly when one partner works shifts and the other works 9 to 5
+ai	compare redis vs memcached for session storage
+ai	convert this to bullet points for slack
+ai	if I buy a jacket marked 30% off and then use an extra 15% coupon plus 8.25% sales tax on $160, what's the total
+ai	eli5 how cors protects browsers
+ai	help me plan a low-key surprise anniversary picnic keeping everything under $120 and portable on a bike
+ai	my dishwasher leaves gritty white film on glasses even after refilling rinse aid, walk me through checking causes
+ai	brainstorm 12 distinctive podcast titles about forgotten mid-century industrial design
+ai	draft a one-page project charter template for migrating a legacy billing service off our monolith
+ai	pros and cons of a 4-day workweek
+ai	write a CSS Grid layout with a sticky 240px sidebar that collapses gracefully to a single column below 768px
+ai	explain compound probability with replacement versus without replacement using a deck of 52 cards
+ai	give me a kind way to tell my parents we're hosting Christmas at our own house this year
+ai	design a 4-week couch-to-5k ramp tailored for someone returning from minor Achilles soreness
+ai	why would a Rust borrow checker complain about returning a reference to a local String inside a match arm
+ai	critique this short bio for a freelance science illustrator and tighten it under 80 words
+ai	help me calculate whether solar panels costing $19,500 after credits pay off given a $215 average monthly electric bill
+ai	explain why vaccines can prevent severe disease even when they don't fully block mild infection
+ai	brainstorm 10 realistic side-project ideas that combine local public transit data with lightweight mobile notifications
+ai	draft a polite follow-up note after completing a panel interview 6 business days ago with no update
+ai	I need to organize 1,200 family photos spread across 4 old drives, give me a step-by-step deduplication workflow
+ai	troubleshoot why my espresso pulls in 11 seconds looking watery even after increasing the dose to 19 grams
+ai	write an idiomatic JavaScript debounce helper that supports leading-edge execution and manual cancel
+ai	compare LLC taxed as S-corp versus plain single-member LLC once net profit crosses $110,000
+ai	rewrite these three bullet points on my resume so they emphasize measurable outcomes instead of daily duties
+ai	if a cylindrical water tank is 4 ft wide and 6 ft tall, roughly how many gallons does it hold when 80% full
+ai	explain zero-knowledge proofs using a locked color-coded doorway story a 12-year-old can follow
+ai	help me structure a difficult 1-on-1 conversation with a direct report who constantly misses sprint handoffs
+ai	plan a 6-hour layover inside Amsterdam for two first-timers who want coffee, art, and zero rushing
+ai	why does my Linux cron job work perfectly when run manually in bash but silently fail every night at 2:00am
+ai	invent 8 crisp fictional town names inspired by misty Pacific Northwest logging valleys
+ai	evaluate whether it's worth spending $1,800 to replace a 9-year-old electric water heater proactively before it leaks
+ai	draft a neighborhood flyer announcing a weekend block yard sale with parking reminders
+ai	explain the Monty Hall problem by tracing what happens with 100 doors instead of just 3
+ai	give me a simple decision matrix to choose between three competing SaaS analytics vendors
+ai	write a Dockerfile multi-stage build for a Go binary that produces a minimal non-root production image
+ai	my cat suddenly started peeing on bathmats right after we moved furniture, help me sort medical vs stress steps
+ai	brainstorm 9 icebreaker prompts for an engineering offsite that won't make introverts groan
+ai	rewrite this overly defensive customer support response so it acknowledges frustration and gives a concrete fix
+ai	compare learning piano versus acoustic guitar first for an adult with only 20 minutes a day to spare
+ai	solve how much 20% saline solution and 5% saline solution to mix to get 600 mL of 10% saline
+ai	explain what database vacuuming does in PostgreSQL and why autovacuum lag can bloat disk usage
+ai	build a packing checklist for a 5-day autumn cabin trip in Vermont with unpredictable rain
+ai	why does my iPhone photo import over USB keep dropping halfway through transferring 400 HEIC files
+ai	suggest 6 ways to make a small 480 sq ft studio apartment feel visually larger without painting walls
+ai	draft a short sponsor pitch letter for a local youth robotics team needing $2,500 for travel costs
+ai	explain the intuition behind Bayes' theorem without writing a single fraction until the very end
+ai	help me compare two daycare options when one costs $420/month more but cuts daily commuting by 50 minutes
+ai	write a Python script logic outline to detect near-duplicate markdown notes using shingled n-grams
+ai	my home printer refuses to connect to AirPrint only after my router auto-updated firmware last night, how do I isolate it
+ai	brainstorm 10 engaging workshop activities to teach high school seniors basic personal taxes
+ai	paraphrase this dense lease indemnity clause in plain conversational language so I know what I'm agreeing to
+ai	how many combinations of 3 books can I pick from a shelf of 11 if order doesn't matter
+ai	is a 5% raise good with 3.2% inflation
+ai	draft a friendly boundary-setting email telling relatives we're doing a $25 gift exchange cap this year
+ai	design a balanced 4-day push/pull strength split for someone training in a cramped garage gym
+ai	troubleshoot why my CSS sticky header stops sticking the moment I add overflow hidden to a parent wrapper
+ai	give me 8 strong tagline options for a small-batch sourdough cracker brand sold at farmers markets
+ai	assess the pros and cons of moving my personal notes from Notion into plain local Markdown files
+ai	rewrite this academic paragraph so it reads smoothly for an executive newsletter without losing nuance
+ai	if a car depreciates 15% the first year and 12% each following year, what's a $34,000 car worth after 4 years
+ai	explain how TCP congestion control backs off during packet loss without drowning in RFC acronyms
+ai	help me map out a 48-hour reset plan after pulling two brutal late nights ahead of a launch
+ai	why do my homemade chocolate chip cookies spread completely flat even though I followed the ingredient weights
+ai	regex for semver strings
+ai	brainstorm 12 creative themes for a company annual hackathon centered around developer productivity
+ai	compare investing excess cash into a 529 college plan versus a taxable brokerage if my kid might skip college
+ai	draft a crisp elevator pitch for an independent usability consulting practice targeting medical devices
+ai	explain the difference between precision, recall, and F1 score using a spam filter scenario
+ai	help me figure out what to say when a friend asks for honest feedback on a business idea I think is flawed
+ai	plan a gradual 10-day caffeine taper from 400 mg a day down to zero without terrible headaches
+ai	my nginx reverse proxy returns 502 Bad Gateway intermittently only during deployments, guide me through debugging
+ai	gift ideas for a dad who loves woodworking
+ai	write a SQL query to calculate a rolling 7-day average of daily active users ignoring days with zero events
+ai	if I drive 62 miles at 58 mph and 48 miles at 36 mph, what is my true average speed for the whole trip
+ai	explain why quantum entanglement doesn't let you send faster-than-light text messages
+ai	rewrite this harsh PR review comment so it explains the race condition clearly and stays collaborative
+ai	help me prepare for a behavioral interview question about a time I disagreed with a senior leader
+ai	design a simple filing folder structure for 7 years of freelance tax receipts, invoices, and bank PDFs
+ai	why does my MacBook fan ramp to maximum whenever an external 4K monitor is plugged into the left USB-C port
+ai	brainstorm 9 fictional guild names for a fantasy novel about archivists smuggling banned maps
+ai	compare renting a campervan versus staying in roadside motels for a 9-day Utah national parks loop
+ai	turn this bullet outline into a persuasive 3-paragraph memo justifying adding one dedicated QA engineer
+ai	walk me through computing the standard deviation of 12, 15, 18, 20, and 25 by hand
+ai	explain how a heat pump moves heat indoors when outside air feels freezing at 15 degrees Fahrenheit
+ai	politely decline a wedding invite
+ai	create a weekend decluttering checklist for an overstuffed garage with sports gear, paint cans, and holiday boxes
+ai	debug why my Swift concurrency TaskGroup swallows a thrown error when I cancel child tasks inside the loop
+ai	brainstorm 10 realistic dialogue starters for an awkward reunion between two estranged siblings
+ai	weigh the trade-offs of paying off a 3.4% student loan early versus parking cash in a 4.5% high-yield account
+ai	rewrite my restaurant review so it highlights the slow pacing honestly without sounding mean to the server
+ai	explain why shadows get fuzzier farther away from the object casting them
+ai	help me plan a realistic 6-week prep schedule for a technical system design interview
+ai	write a shell script pattern to safely rotate log files older than 14 days while keeping compressed backups
+ai	my basement dehumidifier runs non-stop yet humidity stays stuck at 68%, walk me through checking what's wrong
+ai	suggest 8 clever names for a neighborhood board-game meetup hosted every second Thursday
+ai	compare monolith-first versus microservices for a 5-person SaaS team chasing product-market fit
+ai	draft a courteous email asking my dentist's office to itemize a $380 billing discrepancy
+ai	if 3 machines produce 90 widgets in 45 minutes, how many widgets do 5 machines produce in 1 hour
+ai	explain why changing the sample size cuts margin of error by the square root rather than linearly
+ai	help me phrase a raise request backed by two major launches and expanded mentoring responsibilities
+ai	3-day rainy weekend plan in portland
+ai	why does my Android build suddenly fail with duplicate class errors after bumping one analytics SDK
+ai	brainstorm 10 interactive classroom demos to illustrate supply and demand curves without textbooks
+ai	help me decide whether to self-publish a niche technical handbook or pitch a small indie publisher
+ai	condense this messy family group chat idea into a clear RSVP message for a July 4th cookout
+ai	explain how garbage collection pauses affect p99 tail latency in JVM services
+ai	write a minimal SwiftUI modifier that adds a subtle shimmer loading state using TimelineView
+ai	my bicycle rear derailleur skips only between gears 5 and 6 under load, walk me through diagnosing cable tension vs hanger bend
+ai	give me 7 creative angles for pitching a local bakery feature story to a city magazine
+ai	compare fixed-rate versus adjustable-rate mortgages when you're fairly sure you'll move within 5 years
+ai	draft an empathetic note checking in on a former colleague who just got laid off without offering hollow cliches
+ai	calculate the monthly payment difference between a 15-year and 30-year $320,000 loan at 6.2% interest
+ai	explain why ocean tides bulge on both sides of the Earth instead of only facing the Moon
+ai	help me break down a massive home renovation budget into contingency, permits, labor, and finishes
+ai	plan a 3-day solo writing retreat somewhere quiet with reliable mornings and minimal distractions
+ai	why would a Python asyncio task hang forever when I accidentally call a blocking time.sleep inside a coroutine
+ai	brainstorm 12 original flavors for a small craft soda company using herbs and orchard fruit
+ai	critique the pacing of a story opening that spends 1,200 words describing weather before introducing any conflict
+ai	rewrite these release notes so non-technical store managers immediately notice what changed in checkout
+ai	if a store marks items up 40% over cost and later discounts them 25%, what actual profit margin remains
+ai	explain the difference between symmetric encryption and hashing to someone setting up their first web app
+ai	give me a diplomatic script for addressing a roommate who consistently leaves dishes soaking for 3 days
+ai	build a 20-minute daily mobility routine targeting tight hips and rounded shoulders from desk work
+ai	write a parameterized SQLite query pattern in Swift to prevent SQL injection while supporting optional filters
+ai	my sourdough loaf keeps coming out gummy in the center even with an internal temp of 208 F, help me troubleshoot
+ai	brainstorm 8 fundraising event ideas for a community garden that need fewer than 6 volunteers
+ai	compare hiring a generalist full-stack engineer versus splitting the budget across two part-time specialists
+ai	draft a short speech introducing a retiring high school band director after 32 years of teaching
+ai	a jar has 5 red marbles, 4 blue marbles, and 3 green marbles; find the probability of pulling two different colors
+ai	explain why cold water freezes faster only under very specific Mpemba-like conditions rather than as a universal rule
+ai	help me sort out whether to upgrade my M1 MacBook Air with 8 GB RAM or optimize my dev workflow first
+ai	create a 7-day itinerary for Lisbon and Sintra emphasizing walkable neighborhoods and late afternoon viewpoints
+ai	debug why docker build ignores .dockerignore
+ai	brainstorm 10 realistic micro-SaaS problems faced specifically by independent HVAC contractors
+ai	translate this blunt performance review sentence into balanced, growth-focused coaching language
+ai	compare keeping an emergency fund in a HYSA versus a 4-week T-bill ladder considering state income tax
+ai	write an HTML + CSS email signature layout that degrades cleanly in older Outlook desktop clients
+ai	if a subscription earns $19/month with 4% monthly churn and $140 acquisition cost, roughly when does it break even
+ai	explain how a transformer's self-attention lets a word gather context from earlier words in a sentence
+ai	help me write a polite refusal when an acquaintance asks to borrow my pickup truck for a 300-mile move
+ai	design a fair chore-rotation schedule for a 4-bedroom house share covering kitchen, trash, and bathroom cleaning
+ai	my TV soundbar audio drifts 200 milliseconds behind actors' lips only on 4K streaming apps, how do I isolate the delay
+ai	give me 10 quirky trivia category ideas for a Friday night neighborhood fundraiser
+ai	help me think through whether adding a paid tier to my free open-source CLI tool will alienate contributors
+ai	rewrite this clunky privacy notice snippet so a regular customer actually understands how cookies are used
+ai	how much paint do I need for two coats in a 14x16 ft room with 9 ft ceilings, two doors, and three windows
+ai	explain why some antibiotics don't help viral sinus infections and why finishing prescribed courses matters
+ai	draft a short bio for a conference speaker panel on practical observability for lean teams
+ai	plan a gradual 8-week reading schedule to finish a dense 900-page history book without losing track of characters
+ai	troubleshoot why my iOS simulator push notification test script succeeds silently without displaying a banner
+ai	brainstorm 9 visual metaphors to illustrate network latency in a product keynote slide
+ai	compare learning Rust versus Go next if I already write Python daily and mostly build backend APIs
+ai	polish this polite complaint letter to an airline after a 7-hour tarmac delay broke my connecting flight
+ai	if you fold a sheet of 0.1 mm paper in half 20 times mathematically, how thick does the stack become
+ai	explain why banks care about debt-to-income ratio differently from credit utilization percentage
+ai	help me map out pros and cons of taking a 1-year sabbatical before starting graduate school
+ai	write a clean finite state machine diagram in text for an order refund workflow with partial approvals
+ai	3 ways to keep cilantro fresh longer
+ai	suggest 10 engaging themes for a monthly photography club challenge across winter months
+ai	evaluate the trade-offs between server-side pagination with offset vs cursor keys for a fast-moving social feed
+ai	rewrite this awkward first message on a networking platform so it asks a specific 15-minute question
+ai	calculate how long a 1,500 Wh portable power station runs a 65 W mini-fridge accounting for ~15% inverter loss
+ai	explain the difference between correlation coefficient r and coefficient of determination R squared intuitively
+ai	what should I say after bombing an interview
+ai	plan a productive 90-minute focus block for clearing an inbox of 180 unread emails
+ai	why does my GitHub Actions cache miss on every pull request even though the lockfile didn't change
+ai	brainstorm 10 charming names for a small wooden canoe rental dock on a Minnesota lake
+ai	compare using WebSockets versus Server-Sent Events for a live dashboard that only pushes server updates
+ai	draft a short parent email organizing volunteers and snack rotations for a Saturday soccer tournament
+ai	if a recipe needs 225 g butter and 340 g flour, how much of each do I need for 1.6 batches rounded practically
+ai	explain why airplane cabin pressure is kept near 7,000 feet elevation instead of sea level
+ai	help me prioritize six competing Q3 roadmap items using effort, revenue risk, and customer urgency
+ai	write a Python list comprehension alternative using generators to process a 5 GB log file in constant memory
+ai	my home thermostat short-cycles every 4 minutes when it drops below 30 F outside, help me trace likely causes
+ai	brainstorm 8 simple card-game rules using a standard deck that families can learn in 3 minutes
+ai	help me decide whether to buy a refurbished ThinkPad for $650 or spend $1,250 on a new ultrabook for coding
+ai	convert this casual voice-memo rambling about product positioning into three crisp homepage headlines
+ai	check if 17/25 or 21/32 is bigger mentally
+ai	explain how optimistic UI updates handle rollback cleanly when a network POST unexpectedly returns 409
+ai	draft a tactful message asking a photographer friend for their standard rates instead of expecting a freebie
+ai	create a 10-day gentle acclimatization plan before hiking above 11,000 feet in Colorado
+ai	why would an Excel SUMIFS formula return zero even though the visible cells look like matching numbers
+ai	brainstorm 12 distinctive chapter titles for a beginner's guide to urban balcony gardening
+ai	compare SQLite FTS5 versus a dedicated search engine like Typesense for indexing 150,000 product SKUs
+ai	fix my run-on sentence concisely
+ai	if I burn 2,350 calories a day and target a 400-calorie deficit, roughly how many weeks to drop 14 pounds
+ai	explain why noise-canceling headphones excel at steady airplane hum but struggle with sudden human speech
+ai	help me think through setting fair equity splits between a technical founder and a domain-expert sales founder
+ai	write a quick checklist to vet a used hybrid car with 115,000 miles before paying a mechanic for inspection
+ai	my CSS flexbox row overflows horizontally on mobile Safari instead of wrapping cards cleanly, help me fix the logic
+ai	give me 9 imaginative story premises combining forgotten railway stations with time-slip mysteries
+ai	compare choosing a 20-year term life policy for $750k versus layering a 10-year and 30-year policy
+ai	draft a friendly reminder email to club members whose annual $45 dues are 2 weeks past the deadline
+ai	compute the probability of rolling at least one 6 in 4 tosses of a fair six-sided die
+ai	explain what backpressure means in streaming systems using a busy bakery conveyor belt metaphor
+ai	plan a memorable rainy-weekend birthday indoors for a 10-year-old obsessed with geology and space
+ai	why does my laptop USB-C hub disconnect external drives whenever I unplug the HDMI cable
+ai	brainstorm 10 realistic prompts to get a shy team speaking up during a remote sprint retrospective
+ai	rewrite this technical bug report so non-engineers understand customer impact and reproduction severity
+ai	weigh saving for a 20% home down payment versus buying sooner with 10% down and paying PMI at current rates
+ai	draft an enthusiastic thank-you note to a mentor who introduced me to two hiring managers
+ai	if 12% of a software team is on vacation and 33 engineers remain active, roughly how large is the full team
+ai	explain why sourdough starters rely on both wild yeast and lactic acid bacteria working in balance
+ai	help me structure a crisp 5-slide executive deck explaining why our onboarding drop-off spiked in step 3
+ai	write a minimal Python CLI argument outline for a batch image resizer that supports dry runs
+ai	my car AC blows cool air at highway speeds but warms up at red lights, help me narrow down cooling-fan vs refrigerant issues
+ai	brainstorm 10 low-stress hobbies for someone who stares at screens 10 hours a day and lives in an apartment
+ai	compare self-hosting Sentry versus paying for a hosted error-tracking tier for a team of 8 developers
+ai	rewrite this apology to my neighbor after our fence contractor accidentally left lumber across their driveway
+ai	explain birthday paradox intuition in plain english
+ai	give me a simple pros/cons breakdown for converting an attached 1-car garage into a quiet home office
+web	delta flight 418 status
+web	noaa
+web	apple developer swift concurrency docs
+web	trader joes hours oakland rockridge
+web	irs form 1040 schedule c pdf
+web	bosch 00651956 dishwasher water inlet valve
+web	dune part two streaming availability
+web	population of boise idaho 2025
+web	github actions docs cache action
+web	costco gas prices near me
+web	weather radar chicago loop
+web	2023 honda cr-v oil filter part number
+web	uscis i-9 form download
+web	gmail login
+web	elevation of mount hood in feet
+web	nyc congestion pricing exemption form pdf
+web	united airlines baggage fee calculator
+web	patagonia black hole duffel 55l dimensions
+web	arsenal vs liverpool live score
+web	fda recall lookup romaine lettuce
+web	wikipedia treaty of westphalia date
+web	cvs minute clinic austin congress ave
+web	nike pegasus 41 mens wide
+web	amtrak northeast regional 172 schedule
+web	react 19 upgrade guide official docs
+web	yelp ramen nagi palo alto wait time
+web	city of seattle residential parking permit zone map and renewal portal pdf
+web	usd to jpy exchange rate live
+web	severance season 2 episode list imdb
+web	height of the burj khalifa in meters
+web	mdn web docs
+web	whole foods market hours boulder co
+web	faa airworthiness directive cessna 172
+web	taylor swift folklore tracklist
+web	home depot cedar fence pickets 6 ft
+web	social security office phoenix downtown address
+web	toyota tacoma 2024 towing capacity specs
+web	github cli brew install command
+web	bart schedule downtown berkeley to sfo
+web	npr tiny desk concert khruangbin youtube
+web	zillow bend oregon
+web	nba playoffs bracket 2025
+web	target pharmacy phone number minneapolis
+web	epson et-2850 printer driver macos
+web	slack status page outage
+web	u.s. department of state ds-11 first time adult passport application instructions pdf
+web	breville barista express manual pdf
+web	sea-tac airport tsa wait times
+web	imdb
+web	ikea billy bookcase width cm
+web	usda plant hardiness zone map zip code
+web	vanguard login personal investors
+web	usps tracking
+web	national weather service 7 day hourly forecast for anchorage alaska zip 99501
+web	celtics vs knicks box score
+web	airbnb cancellation policy moderate
+web	sams club membership renewal price
+web	python 3.13 changelog
+web	seattle public library central branch hours
+web	samsung qn90c 65 inch rtings review
+web	sec 10-k microsoft 2025 filing
+web	redfin mortgage calculator california
+web	spruce eats classic negroni recipe
+web	spotify web
+web	density of liquid mercury g/cm3
+web	university of washington medical center montlake visitor parking garage daily rates
+web	bosch 800 series dishwasher specs pdf
+web	flightaware n172sp live map
+web	pitchfork review blonde frank ocean
+web	texas comptroller sales tax rate lookup
+web	makita 18v 5ah battery bl1850b price
+web	portland oregon sunrise sunset times today
+web	nfl schedule week 9 tv channels
+web	chase sapphire preferred annual fee
+web	moen 1225 cartridge replacement part
+web	harvard business review customer portal
+web	atomic weight of tungsten
+web	trader joes brooklyn court st hours
+web	cdc vaccine schedule adults 2025 pdf
+web	honda civic 2022 tire pressure psi
+web	rottentomatoes past lives score
+web	speedtest
+web	amc lincoln square 13 showtimes tonight
+web	airbnb host support phone number
+web	usgs earthquake map southern california
+web	kansas city bbq joe's menu prices
+web	apple macbook air m3 tech specs
+web	form w-9 blank pdf irs
+web	premier league top scorers 2025
+web	best buy return policy electronics
+web	npr planet money podcast episodes
+web	swift package index grdb
+web	distance from denver to salt lake city miles
+web	staples copy and print hours boston
+web	kohler k-4421 toilet tank flapper part
+web	yelp best tacos mission district sf
+web	fema flood map service center by address
+web	lego star wars ultimate collector series millennium falcon 75192 official instruction manual pdf
+web	weather forecast bar harbor maine
+web	nhl playoff scores tonight
+web	venmo instant transfer fee limit
+web	logitech mx master 3s firmware download
+web	wikipedia battle of midway date
+web	home depot hours sacramento arden way
+web	dewalt dcd771 charger model number
+web	american airlines flight 1047 live departure gate and arrival baggage carousel status
+web	letterboxd parasite director rating
+web	epa mpg ratings 2024 subaru outback
+web	crate and barrel outlet chicago address
+web	garmin forerunner 265 weight grams
+web	stripe docs
+web	london tube status tfl live
+web	nytimes spelling bee today hints
+web	ssa office locator zip code
+web	eur to gbp historical chart 5 year
+web	metacritic hollow knight switch score
+web	walgreens photo printing 1 hour locations
+web	kitchenaid artisan 5 qt mixer attachment hub
+web	noaa hurricane tracker atlantic
+web	reddit r/swift
+web	f1 drivers championship standings 2025
+web	fidelity rollover ira login
+web	yeti rambler 26 oz lid replacement
+web	docker hub official nginx tags
+web	seattle weather hourly radar
+web	serious eats kenji roast potatoes recipe
+web	cdc yellow book travel health thailand
+web	ticketmaster chase center concerts schedule
+web	goodreads the remains of the day reviews
+web	usgs stream gauge colorado river lees ferry
+web	starbucks reserve roastery seattle hours
+web	samsung galaxy s24 ultra gsmarena specs
+web	sec edgar company search
+web	espn scoreboard
+web	delta sky club terminal 4 jfk hours
+web	dyson v11 replacement battery click-in
+web	wikipedia longest river in europe
+web	caltrain weekday timetable northbound
+web	imdb succession season 4 finale rating
+web	massachusetts department of revenue form 1 resident income tax booklet 2025 pdf
+web	lg c4 oled 55 inch best buy price
+web	github rust-lang rust releases
+web	nashville hot chicken prince's menu
+web	airnow air quality index portland
+web	southwest rapid rewards login
+web	weber spirit e-310 grill grates part number
+web	speed of sound in air at 20 c
+web	ikea hours emeryville ca
+web	irs publication 527 residential rental property 2025 tax year official pdf
+web	anthony bourdain parts unknown episodes list
+web	flightradar24 ual 837
+web	apple store
+web	2024 toyota rav4 hybrid limited factory tire size and cold pressure psi specs
+web	npm package zod version history
+web	boston public market vendors list
+web	shure sm7b impedance ohms spec sheet
+web	msft dividend history ex-date
+web	wikipedia tallest waterfall in the world
+web	ups store drop off hours near me
+web	vitamix 5200 container 64 oz replacement
+web	google flights sfo to hnd nonstop
+web	netflix top 10 movies us this week
+web	nist password guidelines sp 800-63b pdf
+web	chipotle nutrition calculator pdf
+web	tennis atp rankings top 20 live
+web	verizon outage map florida
+web	b&h photo return window days
+web	genius lyrics fast car tracy chapman
+web	sqlite release history page
+web	deepest point in the atlantic ocean
+web	ace hardware hours madison wi
+web	subaru forester 2021 battery group size
+web	metropolitan museum of art admission tickets
+web	sony a7 iv firmware update download
+web	sp500 index closing price yesterday
+web	fda approved sunscreens list pdf
+web	nordstrom rack downtown seattle address
+web	bose qc45 charging cable type
+web	amtrak california zephyr train 5 status
+web	alltrails
+web	craigslist sf
+web	new york state department of motor vehicles mv-82 vehicle registration title application pdf
+web	milwaukee m18 fuel impact driver 2953-20
+web	apple tv status page
+web	phoenix az weather 7 day forecast
+web	mlb box score dodgers vs padres
+web	capital one 360 login
+web	brother ql-800 label tape dk-2205
+web	wikipedia population of japan 2024
+web	rei used gear trade-in store locator
+web	nikon zf dimensions weight specs
+web	usgs volcano observatory yellowstone updates
+web	rotten tomatoes severance audience score
+web	irs mileage rate 2025 business
+web	philz coffee menu palo alto
+web	bosch 18v battery gba18v80 price
+web	github tailwindlabs tailwindcss docs
+web	denver airport parking garage rates
+web	billboard hot 100 top 10 this week
+web	federal reserve fomc calendar
+web	le creuset 5.5 qt dutch oven diameter
+web	austin tx pollen count today
+web	formula 1 monaco gp qualifying results
+web	schwab login brokerage account
+web	whirlpool w10882923 icemaker assembly
+web	square footage of an acre
+web	dallas love field southwest arrivals
+web	wikipedia when was the golden gate bridge opened
+web	trader joes hours chicago lincoln park
+web	honda accord 2023 brake pad part number
+web	spotify top podcasts global chart
+web	noaa marine forecast puget sound
+web	apple iphone 16 pro max screen size
+web	california labor code 226 pay stub
+web	delta airlines customer service number
+web	knipex cobra pliers 87 01 250 price
+web	pypi requests latest release
+web	sfmoma hours free admission days
+web	imdb the wire season 1 episode 1
+web	treasury 10 year yield live
+web	freezing point of seawater fahrenheit
+web	costco wholesale hours kirkland wa
+web	samsung 990 pro 2tb nvme specs
+web	faa drone registration login faadronezone
+web	nfl sunday night football kickoff time
+web	blue bottle coffee oakland ferry building
+web	thermos king food jar 16 oz replacement gasket
+web	w3c wcag 2.2 quick reference
+web	houston tx heat advisory forecast
+web	bon appetit basque cheesecake recipe
+web	nasa james webb gallery latest images
+web	kohler k-30812 bathroom faucet specs pdf
+web	pga tour leaderboard masters
+web	chase bank routing number california
+web	dji mini 4 pro fly more combo weight
+web	wikipedia capital of ethiopia
+web	alaska airlines flight 1282 status
+web	criterion collection barnes and noble sale dates
+web	florida dmv bill of sale form hsmv 82050
+web	anker 737 power bank 24k airline legal
+web	microsoft 365 service health dashboard
+web	minneapolis weather radar live
+web	serie a standings live table
+web	vanguard total stock market etf vti expense ratio
+web	honda odyssey 2020 wiper blade sizes
+web	library of congress digital collections maps
+web	patagonia worn wear store portland
+web	miele classic c1 vacuum bag type gn
+web	nyc 311 alternate side parking rules today
+web	pitchfork best new albums 2025
+web	irs form 4868 extension pdf
+web	sony ps5 slim disk drive dimensions
+web	stack overflow login
+web	miami airport parking daily rates
+web	olympics 2024 women's marathon winner time
+web	amex login cardmember account
+web	kohler gp76851 flapper installation sheet
+web	wikipedia
+web	heb grocery store hours houston heights
+web	toyota corolla 2023 coolant specification
+web	apple podcasts serial season 1
+web	github postgres postgres releases
+web	salt lake city traffic cameras udot
+web	crunchyroll jujutsu kaisen episode list
+web	nist leap year calendar table
+web	rei co-op portland pearl district phone
+web	dewalt dcs391 6.5 inch blade specs
+web	coinbase btc usd spot price
+web	wikipedia length of the panama canal
+web	southwest airlines check in page
+web	lego technic porsche 911 rsr 42096 manual pdf
+web	washington post crossword archive
+web	california state parks camping reservecalifornia
+web	yeti tundra 45 interior dimensions
+web	ncaa men's basketball ap top 25
+web	verizon fios login bill pay
+web	shimano ultegra r8000 chain length link count
+web	boiling point of water at 10000 feet
+web	national gallery of art dc hours
+web	sennheiser hd 650 cable replacement
+web	amtrak empire builder route map pdf
+web	letterboxd in the mood for love
+web	social security full retirement age chart ssa
+web	bose soundlink flex 2 release date

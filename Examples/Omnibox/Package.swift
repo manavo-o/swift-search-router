@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "Omnibox",
     dependencies: [
-        .package(url: "https://github.com/manavo-o/swift-search-router.git", from: "0.1.0")
+        .package(url: "https://github.com/manavo-o/swift-search-router.git", from: "0.2.0")
     ],
     targets: [
         .executableTarget(name: "Omnibox", dependencies: [

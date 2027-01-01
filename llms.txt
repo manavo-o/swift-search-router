@@ -4,7 +4,7 @@
 
 ## Integration
 
-- [Swift Package Manager setup](https://github.com/manavo-o/swift-search-router#add-to-your-browser): Swift 5.9+, product SearchRouter, version 0.1.0.
+- [Swift Package Manager setup](https://github.com/manavo-o/swift-search-router#add-to-your-browser): Swift 5.9+, product SearchRouter, version 0.2.0.
 - [Working browser routing example](https://github.com/manavo-o/swift-search-router/blob/main/Examples/Omnibox/Sources/main.swift): opt-in automatic routing and a per-query web override.
 - [Public API implementation](https://github.com/manavo-o/swift-search-router/blob/main/Sources/SearchRouter/Intent.swift): import SearchRouter and call SearchIntent.predict(query). True suggests AI, false suggests web. Resolve URLs, commands, and explicit user selections first.
 

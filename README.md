@@ -4,7 +4,7 @@
 
 [Install](#add-to-your-browser) · [Runnable omnibox example](https://github.com/manavo-o/swift-search-router/tree/main/Examples/Omnibox) · [Hugging Face model](https://huggingface.co/Specter101/swift-search-router) · [Plain-text integration guide](https://github.com/manavo-o/swift-search-router/blob/main/llms.txt)
 
-On an Apple M4, the classifier averaged **57 ns per general query** and **124 ns per numeric query** in a warm release benchmark. The compiled lookup tables contain **34 KiB** of data. [Reproduce the measurements](#benchmarks).
+The model ships with **405.7 KiB** of lookup tables. [Benchmarks](#benchmarks) cover accuracy on synthetic English searches and throughput on Apple M4.
 
 ```swift
 import SearchRouter
@@ -22,7 +22,7 @@ Use Swift Package Manager with Swift 5.9 or newer. In Xcode, choose **File → A
 For a Swift package, add the repository to your package dependencies.
 
 ```swift
-.package(url: "https://github.com/manavo-o/swift-search-router.git", from: "0.1.0")
+.package(url: "https://github.com/manavo-o/swift-search-router.git", from: "0.2.0")
 ```
 
 Then add the library to your browser target’s dependencies.
@@ -59,45 +59,82 @@ func destination(forSearch query: String,
 
 - **Start with an AI suggestion.** Offer automatic routing as an opt-in setting and keep a one-step web override.
 - **Keep private browsing policy in your browser.** The package never sends or logs queries. Forwarding a query to a remote assistant is a separate action your browser controls.
-- **Treat the result as a preference.** The Boolean is a classification, not a confidence estimate. Inputs over 2,048 UTF-8 bytes return `false`. URL detection and provider selection are outside this library.
+- **Treat the result as a preference.** The Boolean supplies a classification without a confidence estimate. Inputs over 2,048 UTF-8 bytes return `false`. URL detection and provider selection are outside this library.
 
 ## Benchmarks
 
-Run the benchmark from the repository root.
+**Independent evaluation.** Five Gemini 4 Helium agents produced [2,498 held-out searches](Evaluation/helium.tsv) across technology, travel, public services, education and everyday life. Their instructions excluded project files, earlier examples, model outputs and the other batches. These searches have a median length of 20 words, ranging from 6 to 44. The labels are the authors’ intended routes. They may differ from a particular user's preference. See the [protocol and results](Evaluation/README.md) for the batch sizes, exclusions and spelling test.
 
-```sh
-swift run -c release router-bench
-```
+The current model routed **2,385/2,498 (95.48%)** correctly both as written and with one extra spelling error per query. The edit changed two predictions, fixing one error and introducing one. The first frozen context model scored 95.08% on the searches as written. The current result is a repeat measurement after further development on separate data. **The 99% accuracy target remains unmet.** `make check-holdout` reports this failure.
 
-| Synthetic English panel | Correct | Web sent to AI | AI sent to web | Time per query |
+**Five-fold cross-validation.** The router classified 9,677/10,424 training examples correctly (92.83%), including 3,789/3,968 with at least ten words (95.49%). A stable hash assigns each training query to a fold. All fits exclude that fold when estimating coefficients. This diagnostic measures classification on the supplied training text with spelling recovery disabled, since the training executable contains no generated vocabulary. We used cross-validation and separate development examples to select the model.
+
+### Development history
+
+Eleven earlier panels now serve as regression tests. Their mistakes informed changes to the vocabulary, training examples and model settings. The current 3,686/3,686 regression score measures how well the router retains those fixes. The table records what earlier candidates achieved **before reviewing each panel’s errors**.
+
+| Panel | Earlier result | Author |
+| --- | ---: | --- |
+| [Long](Evaluation/long.tsv) | 386/399 (96.74%) | Gemini 4 Helium |
+| [Former holdout](Evaluation/holdout.tsv) | 491/500 (98.20%) | Gemini 4 Helium |
+| [Context](Evaluation/context.tsv) | 391/400 (97.75%) | Gemini 4 Helium |
+| [Paired topics](Evaluation/paired.tsv) | 95/100 (95.00%) | Coding assistant |
+| [Conversational](Evaluation/conversational.tsv) | 119/120 (99.17%) | Coding assistant |
+
+The previous [100-query test](Evaluation/test.tsv) scored 100/100 when it was first run. The same coding assistant that developed the model wrote those examples. That panel is now part of the regression suite. The context panel reached 393/400 after work on the paired topics and before we inspected its errors. The paired panel asks for different destinations on the same topic. The conversational panel includes 60 examples per class. Helium also generated some training data, so similar phrasing can occur across files. The [benchmark](Sources/Benchmark/main.swift) rejects repeated queries across training and the supplied panels after removing case, whitespace and punctuation differences. It cannot detect all paraphrases.
+
+### Release measurements
+
+| Panel | Correct | Time/query | p99 | Max |
 | --- | ---: | ---: | ---: | ---: |
-| [General](Evaluation/general.tsv) | 293/308 (95.13%) | 9 | 6 | 57 ns |
-| [Contains digits](Evaluation/numeric.tsv) | 286/295 (96.95%) | 3 | 6 | 124 ns |
+| [General](Evaluation/general.tsv) | 308/308 | 589 ns | 5,625 ns | 9,250 ns |
+| [Numeric](Evaluation/numeric.tsv) | 295/295 | 660 ns | 5,041 ns | 8,041 ns |
+| [Mixed](Evaluation/mixed.tsv) | 396/396 | 724 ns | 6,000 ns | 11,625 ns |
+| [Fragments](Evaluation/fragments.tsv) | 484/484 | 679 ns | 6,000 ns | 40,833 ns |
+| [Explicit](Evaluation/explicit.tsv) | 584/584 | 1,623 ns | 9,625 ns | 13,834 ns |
+| [Long](Evaluation/long.tsv) | 399/399 | 3,426 ns | 17,916 ns | 25,833 ns |
+| [Former holdout](Evaluation/holdout.tsv) | 500/500 | 3,782 ns | 16,375 ns | 31,459 ns |
+| [Paired](Evaluation/paired.tsv) | 100/100 | 1,667 ns | 5,667 ns | 6,916 ns |
+| [Context](Evaluation/context.tsv) | 400/400 | 3,094 ns | 13,542 ns | 17,541 ns |
+| [Conversational](Evaluation/conversational.tsv) | 120/120 | 1,605 ns | 9,000 ns | 9,250 ns |
+| [Earlier test](Evaluation/test.tsv) | 100/100 | 1,833 ns | 8,333 ns | 9,167 ns |
+| [Earlier test + typo](Evaluation/test.tsv) | 100/100 | 3,417 ns | 11,041 ns | 11,208 ns |
+| [Luna development](Evaluation/luna.tsv) | 1,298/1,304 | 2,523 ns | 11,500 ns | 76,583 ns |
+| [Luna development + typo](Evaluation/luna.tsv) | 1,298/1,304 | 4,600 ns | 13,500 ns | 31,333 ns |
+| [Independent Helium](Evaluation/helium.tsv) | 2,385/2,498 | 7,626 ns | 24,916 ns | 59,792 ns |
+| [Independent Helium + typo](Evaluation/helium.tsv) | 2,385/2,498 | 9,621 ns | 27,625 ns | 46,333 ns |
 
-Measured on Apple M4, macOS, Swift 6.4.2. Each time is the median of nine batch averages, each covering 500 passes through the panel after warmup. The [benchmark](Sources/Benchmark/main.swift) times the public classifier and loop overhead. It excludes loading the queries, browser navigation checks, and provider latency. These are warm throughput measurements, not tail latency or a guarantee for other hardware.
-
-The panels were generated independently of training using synthetic queries. The benchmark rejects repeated queries across training and evaluation after lowercasing and removing punctuation and whitespace. This catches exact normalized repeats, not paraphrases. Both panels are now regression fixtures. Reserve fresh examples for evaluating changes.
-
-**Known limits.** The model was trained for English. Short technical searches can plausibly mean either intent. For example, the model routed `http 502 bad gateway nginx` to AI when the label favored web. Check false positives on your own representative, consented or synthetic queries before enabling automatic routing.
+Measurements cover synchronous classification on Apple M4, macOS, Swift 6.4.2. They exclude providers and network time. Each reported time per query is the median of nine warm batch averages. Each batch makes up to 500 passes, targeting 12,000 calls per panel. The p99 and maximum come from ten separately timed calls per query, including clock overhead. These measurements cannot guarantee a deadline on every device.
 
 ## How it works
 
-[SearchIntent](Sources/SearchRouter/Intent.swift) hashes words, neighboring pairs, positions, and query shape into a sparse logistic regression. The trainer assigns collision-free slots to known features. A 48-bit fingerprint rejects unknown keys except in the rare case of a matching fingerprint.
+[SearchIntent](Sources/SearchRouter/Intent.swift) uses sparse logistic regression with hashed words, adjacent pairs, word positions and query shape. General features get a learned adjustment on queries with at least ten whitespace-separated words. The tokenizer distinguishes likely years from quantities, retains mixed identifiers such as `M3` and also scores their digit-masked forms. Numeric features capture nearby words and arithmetic operators.
 
-Queries containing numbers get a second pass. It uses nearby words, standalone quantities, four-digit values, and mixed identifiers such as `M3`. This lets the model learn different signals for calculations and product lookups while keeping nonnumeric scores unchanged.
+The [trainer](Training/train-search.swift) first fits the general model on [the base corpus](Training/search-intent.tsv). It fits a second model on the base corpus plus [additional examples](Training/context.tsv) to capture how a long query frames a task. The context model gives the additional examples 1.6 times the training weight. It uses extra word and phrase groups, word position and capitalization. For long queries it counts the opening word twice, since that word often specifies the task. We blend two fits at export. The fit using recurring features contributes 75%. The remaining 25% comes from a fit that also accounts for features seen only once. The trainer drops those rare features at export unless they belong to a vocabulary group.
 
-The shipped model has 2,886 nonzero weights. Its 4,096 packed 64-bit entries and 1,024 16-bit multipliers occupy 34 KiB before runtime overhead. The [generated Swift source](Sources/SearchRouter/IntentWeights.swift) is about 69 KB.
+The router uses the context score for a long request if that score is at least 0.30 logit units from the cutoff. Shorter queries and close calls use the general model. The two scores share a slot lookup per feature. The trainer verifies the mapping and the signed 12-bit base scores before export.
+
+For unknown ASCII words the router tries one edit, including transpositions, repeated letters, missing letters and horizontal QWERTY neighbors. It prefers frequent training words and requires the best candidate to score at least twice as high as the runner-up. It leaves words in the vocabulary, numeric tokens, mixed identifiers and non-ASCII words alone. The router tries at most 12 unknown words of 3–19 ASCII letters per query. This only affects features used in routing. It never rewrites the browser's search text. Real-word mistakes and multiple edits can still go undetected.
 
 ## Retrain and verify
 
+Run these commands from the repository root.
+
 ```sh
-make train       # regenerate the checked-in Swift tables
-make check       # verify deterministic weights, run tests and benchmark
+make train            # regenerate the Swift tables
+make check            # compare weights, run unit tests, check regressions and Luna development data
+make benchmark        # report all results including paired spelling tests
+make check-holdout    # enforce all targets, including the independent test
+make cross-validate   # train and score five folds
 ```
 
-Edit [Training/search-intent.tsv](Training/search-intent.tsv) using one lowercase label (`web` or `ai`), a tab, and a query per line. Keep the single blank line between the general corpus and supplemental numeric examples. Every supplemental query must contain a number.
+Both commands that run the Helium panel verify its SHA-256 checksum first. A checked panel must reach 99% accuracy and every individually timed call must take less than 1 ms. The paired variant of an extra file is scored independently with `--typos`. To test new queries, pass labeled files to the benchmark directly.
 
-The [Swift trainer](Training/train-search.swift) fits the general model first, then fits a numeric correction with the general scores held fixed. Commit the updated dataset and generated tables together. Keep evaluation queries out of training.
+```sh
+swift run -c release router-bench --check --typos Evaluation/helium.tsv path/to/new-test.tsv
+```
+
+Use one lowercase label (`web` or `ai`), a tab and a query per line. Keep training and evaluation data separate. Commit updated training data and [generated tables](Sources/SearchRouter/IntentWeights.swift) together. After reviewing errors for model development, evaluate the next model on fresh examples.
 
 ## Origin and license
 
